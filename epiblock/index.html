@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Epiblock – Privacy &amp; licenses</title>
+<title>Epiblock – Privacy, rules &amp; licenses</title>
 <style>
   :root { --bg: #07041a; --card: #120e2e; --edge: #4a3aa0; --text: #ffffff; --soft: #cfc7ec; --cyan: #1fd8f2; --pink: #ff4db2; }
   * { box-sizing: border-box; }
@@ -27,11 +27,11 @@
   summary { padding: 8px 0; color: var(--cyan); font-weight: 600; cursor: pointer; }
   .date, .license { color: var(--soft); font-size: .92rem; }
 
-  /* Tabs without JavaScript: privacy is shown unless the address ends with #licenses. */
-  #licenses { display: none; }
-  #licenses:target { display: block; }
-  #licenses:target ~ #privacy { display: none; }
-  #privacy, #licenses { scroll-margin-top: 120px; }
+  /* Tabs without JavaScript: privacy is shown unless the address ends with #rules or #licenses. */
+  #rules, #licenses { display: none; }
+  #rules:target, #licenses:target { display: block; }
+  #rules:target ~ #privacy, #licenses:target ~ #privacy { display: none; }
+  #privacy, #rules, #licenses { scroll-margin-top: 120px; }
 </style>
 </head>
 <body>
@@ -39,8 +39,43 @@
 
 <p class="logo">Epi<span>block</span></p>
 
+<div id="rules">
+  <nav class="tabs"><a href="#privacy">Privacy</a><a href="#rules" aria-current="page">Rules</a><a href="#licenses">Licenses</a></nav>
+  <article>
+    <h1>Rules for player names</h1>
+    <p class="date">Last updated: 26 December 2026</p>
+    <p>Other players see your name in the leaderboards. By saving a name in Epiblock, you agree to these rules.</p>
+
+    <h2>What is not allowed</h2>
+    <p>Do not use a name that:</p>
+    <ul>
+      <li>insults, threatens or bullies anyone,</li>
+      <li>spreads hate against people, for example because of their origin, skin color, religion, disability, gender or sexual orientation,</li>
+      <li>is vulgar or sexual,</li>
+      <li>supports violence, terrorism, self-harm, drugs or anything illegal,</li>
+      <li>pretends to be a real person, another player or the developer of the game,</li>
+      <li>contains personal data, such as your full name or phone number,</li>
+      <li>is an advertisement,</li>
+      <li>avoids these rules, for example with changed letters or in another language.</li>
+    </ul>
+
+    <h2>How to report or hide a name</h2>
+    <p>Tap a player in the leaderboard. <strong>Report name</strong> sends the name to us and hides it on your phone. <strong>Hide name</strong> only hides it on your phone.</p>
+
+    <h2>What we do</h2>
+    <p>We check the reported names. If a name breaks the rules, we can change or remove it, delete the scores of the player, or block the player from the leaderboards.</p>
+    <p>If you think that we made a mistake, write to the email below.</p>
+
+    <h2>Changes</h2>
+    <p>If these rules change, the new version will be published on this page with a new date.</p>
+
+    <h2>Contact</h2>
+    <p>MatDok, <a href="mailto:mat.dok74@gmail.com">mat.dok74@gmail.com</a></p>
+  </article>
+</div>
+
 <div id="licenses">
-  <nav class="tabs"><a href="#privacy">Privacy</a><a href="#licenses" aria-current="page">Licenses</a></nav>
+  <nav class="tabs"><a href="#privacy">Privacy</a><a href="#rules">Rules</a><a href="#licenses" aria-current="page">Licenses</a></nav>
   <article>
     <h1>Licenses</h1>
     <p>Epiblock uses these works of other people. Thank you!</p>
@@ -78,7 +113,7 @@
 </div>
 
 <div id="privacy">
-  <nav class="tabs"><a href="#privacy" aria-current="page">Privacy</a><a href="#licenses">Licenses</a></nav>
+  <nav class="tabs"><a href="#privacy" aria-current="page">Privacy</a><a href="#rules">Rules</a><a href="#licenses">Licenses</a></nav>
 
   <article>
     <h1>Epiblock Privacy Policy</h1>
@@ -98,11 +133,15 @@
     </ul>
     <p>Other players can see your player name with a number, your score and your place. We use the data only to run the leaderboards and to keep them fair, which is our legitimate interest.</p>
 
+    <h2>Reports of player names</h2>
+    <p>Players can report a name that breaks the <a href="#rules">rules for player names</a>. The report contains the reported name with its number, the player ID of its owner and the leaderboard where it was seen. It does not contain the name or player ID of the person who sends it. We use the reports only to check the names, which is our legitimate interest, and delete them when we no longer need them.</p>
+
     <h2>Who processes the data</h2>
     <p>The leaderboards run on services of Unity Technologies, which processes the data for us and may do so outside your country. See the <a href="https://unity.com/legal/privacy-policy">Unity privacy policy</a>.</p>
+    <p>The reports are sent to Google Forms, so Google processes them and the technical data needed for the connection, such as the IP address of the sender. We do not see this address. See the <a href="https://policies.google.com/privacy">Google privacy policy</a>.</p>
 
     <h2>Data on your phone</h2>
-    <p>The game in progress, best scores, player name and settings are saved in the private storage of the game. If backup is turned on in your phone, Android may save a copy to your own Google Account. We have no access to it and you can turn it off in the settings of your phone.</p>
+    <p>The game in progress, best scores, player name, settings and the list of players whose names you hid are saved in the private storage of the game. If backup is turned on in your phone, Android may save a copy to your own Google Account. We have no access to it and you can turn it off in the settings of your phone.</p>
 
     <h2>How long we keep the data and how to delete them</h2>
     <p>Online data are kept until you ask us to delete them or until we close the leaderboards. Results of past weeks may be archived. Uninstalling the game deletes the data on your phone, but not the online ones.</p>
